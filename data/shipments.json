@@ -58182,7 +58182,7 @@
     "volume_liter": 15.0,
     "remark": "AT Dunia - Francis",
     "company": "ATDUNIA",
-    "has_pod": false,
+    "has_pod": true,
     "photos": [
       {
         "slot": 1,
