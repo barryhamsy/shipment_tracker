@@ -57897,7 +57897,7 @@
     "volume_liter": 575.0,
     "remark": "Sealane",
     "company": "ATDUNIA",
-    "has_pod": true,
+    "has_pod": false,
     "photos": [
       {
         "slot": 1,
