@@ -58538,14 +58538,14 @@
     "customer_phone": "",
     "origin": "Miri",
     "destination": "Bintulu",
-    "etd": "",
+    "etd": "2026-12-02",
     "eta": "",
-    "eta_customer": "",
+    "eta_customer": "2026-12-04",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Packing",
+    "delivery_status": "Loaded to Truck",
     "volume_liter": 1580.0,
-    "remark": "",
+    "remark": "AT Dunia - Francis",
     "company": "ATDUNIA",
     "has_pod": false,
     "photos": [
@@ -58571,9 +58571,9 @@
     "tinting_started_at": "2026-11-28 00:06:54",
     "tinting_completed_at": "2026-11-28 00:06:59",
     "created_at": "2026-11-27 03:43:34",
-    "updated_at": "2026-11-28 06:41:17",
+    "updated_at": "2026-12-02 01:54:47",
     "created_by": "irene",
-    "updated_by": "carlos"
+    "updated_by": "irene"
   },
   {
     "id": 2902,
