@@ -58281,9 +58281,9 @@
     "etd": "2026-12-03",
     "eta": "",
     "eta_customer": "2026-12-08",
-    "actual": "",
+    "actual": "2026-12-03",
     "transporter": "AT DUNIA",
-    "delivery_status": "Loaded to Truck",
+    "delivery_status": "Delivered",
     "volume_liter": 400.0,
     "remark": "AT Dunia - Jaman",
     "company": "ATDUNIA",
@@ -58301,9 +58301,9 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-11-26 03:57:06",
-    "updated_at": "2026-12-03 05:49:54",
+    "updated_at": "2026-12-03 07:11:42",
     "created_by": "irene",
-    "updated_by": "irene"
+    "updated_by": "atdriver"
   },
   {
     "id": 2895,
