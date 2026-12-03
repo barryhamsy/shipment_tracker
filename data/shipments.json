@@ -59042,14 +59042,14 @@
     "customer_phone": "",
     "origin": "Miri",
     "destination": "Bintulu",
-    "etd": "",
+    "etd": "2026-12-03",
     "eta": "",
-    "eta_customer": "",
+    "eta_customer": "2026-12-05",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Packing",
+    "delivery_status": "Loaded to Truck",
     "volume_liter": 150.0,
-    "remark": "",
+    "remark": "AT Dunia - Sidi",
     "company": "ATDUNIA",
     "has_pod": false,
     "photos": [
@@ -59065,9 +59065,9 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-12-01 08:54:31",
-    "updated_at": "2026-12-02 05:14:56",
+    "updated_at": "2026-12-03 05:45:19",
     "created_by": "irene",
-    "updated_by": "carlos"
+    "updated_by": "irene"
   },
   {
     "id": 2917,
