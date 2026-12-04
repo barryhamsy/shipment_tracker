@@ -59246,7 +59246,7 @@
     "volume_liter": 1100.0,
     "remark": "AT Dunia - William",
     "company": "ATDUNIA",
-    "has_pod": false,
+    "has_pod": true,
     "photos": [
       {
         "slot": 1,
