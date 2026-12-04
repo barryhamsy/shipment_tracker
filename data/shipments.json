@@ -59356,7 +59356,7 @@
     "volume_liter": 70.0,
     "remark": "AT Dunia - Sidi",
     "company": "ATDUNIA",
-    "has_pod": false,
+    "has_pod": true,
     "photos": [
       {
         "slot": 1,
