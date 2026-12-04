@@ -59560,6 +59560,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "41ea63630a6d562f6cd05e1b3dc8447c876051c1"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "deae6743ef71008955b50d4620d6ee22f745bfa7"
       }
     ],
     "chromascan": false,
