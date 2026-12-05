@@ -59946,14 +59946,14 @@
     "customer_phone": "",
     "origin": "Miri",
     "destination": "Miri",
-    "etd": "",
+    "etd": "2026-12-05",
     "eta": "",
-    "eta_customer": "",
+    "eta_customer": "2026-12-07",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Packing",
+    "delivery_status": "Loaded to Truck",
     "volume_liter": 20.0,
-    "remark": "",
+    "remark": "AT Dunia - Parsi",
     "company": "ATDUNIA",
     "has_pod": false,
     "photos": [
@@ -59969,9 +59969,9 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-12-04 07:12:23",
-    "updated_at": "2026-12-04 08:17:21",
+    "updated_at": "2026-12-05 03:33:45",
     "created_by": "irene",
-    "updated_by": "carlos"
+    "updated_by": "irene"
   },
   {
     "id": 2942,
