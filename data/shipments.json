@@ -58802,7 +58802,7 @@
     "volume_liter": 600.0,
     "remark": "AT Dunia - Jaman",
     "company": "ATDUNIA",
-    "has_pod": true,
+    "has_pod": false,
     "photos": [
       {
         "slot": 1,
