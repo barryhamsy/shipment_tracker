@@ -60191,14 +60191,14 @@
     "customer_phone": "",
     "origin": "Miri",
     "destination": "Miri",
-    "etd": "",
+    "etd": "2026-12-09",
     "eta": "",
-    "eta_customer": "",
+    "eta_customer": "2026-12-11",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Packing",
+    "delivery_status": "Loaded to Truck",
     "volume_liter": 120.0,
-    "remark": "",
+    "remark": "AT Dunia - Bili",
     "company": "ATDUNIA",
     "has_pod": false,
     "photos": [
@@ -60214,9 +60214,9 @@
     "tinting_started_at": "2026-12-08 07:48:04",
     "tinting_completed_at": "2026-12-08 07:48:10",
     "created_at": "2026-12-08 06:45:27",
-    "updated_at": "2026-12-08 07:48:28",
+    "updated_at": "2026-12-09 07:21:00",
     "created_by": "irene",
-    "updated_by": "carlos"
+    "updated_by": "irene"
   },
   {
     "id": 2949,
