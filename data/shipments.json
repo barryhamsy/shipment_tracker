@@ -59487,14 +59487,14 @@
     "customer_phone": "",
     "origin": "Miri",
     "destination": "Kota Kinabalu",
-    "etd": "",
+    "etd": "2026-12-09",
     "eta": "",
-    "eta_customer": "",
+    "eta_customer": "2026-12-23",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Packing",
+    "delivery_status": "In Transit",
     "volume_liter": 600.0,
-    "remark": "",
+    "remark": "Hup Cargo",
     "company": "ATDUNIA",
     "has_pod": false,
     "photos": [
@@ -59510,9 +59510,9 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-12-03 08:37:48",
-    "updated_at": "2026-12-04 05:57:33",
+    "updated_at": "2026-12-09 07:18:50",
     "created_by": "irene",
-    "updated_by": "carlos"
+    "updated_by": "irene"
   },
   {
     "id": 2929,
