@@ -60763,6 +60763,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "bab1564809aa512790a238caee57a0ae6d613393"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "e6208074ca69a81ffa23b5a91d60555baaab9039"
       }
     ],
     "chromascan": false,
