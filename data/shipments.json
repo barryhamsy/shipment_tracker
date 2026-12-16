@@ -60729,7 +60729,13 @@
     "remark": "",
     "company": "NEPTUNE",
     "has_pod": false,
-    "photos": [],
+    "photos": [
+      {
+        "slot": 1,
+        "ext": "jpg",
+        "sha": "9418148a47d54084d8944a3c6a4ae65d808a4463"
+      }
+    ],
     "chromascan": true,
     "tinting_pcs": 5,
     "tinting_status": "Completed",
