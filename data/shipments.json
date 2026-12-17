@@ -61395,7 +61395,7 @@
     "volume_liter": 50.0,
     "remark": "",
     "company": "ATDUNIA",
-    "has_pod": false,
+    "has_pod": true,
     "photos": [],
     "chromascan": true,
     "tinting_pcs": 4,
