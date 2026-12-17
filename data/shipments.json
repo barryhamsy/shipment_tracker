@@ -60350,7 +60350,7 @@
     "volume_liter": 1047.16,
     "remark": "",
     "company": "ATDUNIA",
-    "has_pod": false,
+    "has_pod": true,
     "photos": [
       {
         "slot": 1,
