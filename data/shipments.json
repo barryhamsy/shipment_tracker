@@ -61691,6 +61691,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "bd397120d52321f20b3b3c997fe9b9705743a536"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "bd397120d52321f20b3b3c997fe9b9705743a536"
       }
     ],
     "chromascan": false,
