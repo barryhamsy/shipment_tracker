@@ -62063,13 +62063,7 @@
     "remark": "",
     "company": "ATDUNIA",
     "has_pod": false,
-    "photos": [
-      {
-        "slot": 1,
-        "ext": "jpg",
-        "sha": "a25a6a9f336c045f33fcdb2ee5cbbedcf2795933"
-      }
-    ],
+    "photos": [],
     "chromascan": false,
     "tinting_pcs": null,
     "tinting_status": null,
