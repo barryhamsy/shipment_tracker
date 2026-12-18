@@ -62014,10 +62014,10 @@
     "id": 3006,
     "so": "1047629589",
     "dn": "9111393978",
-    "customer_name": "TUONG AIK (KUCHING) SDN BHD",
+    "customer_name": "CASHARVEST SDN BHD",
     "customer_phone": "",
     "origin": "Miri",
-    "destination": "Kuching",
+    "destination": "Bintulu",
     "etd": "",
     "eta": "",
     "eta_customer": "",
@@ -62035,7 +62035,7 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-12-18 06:29:26",
-    "updated_at": "2026-12-18 06:29:26",
+    "updated_at": "2026-12-18 06:29:54",
     "created_by": "irene",
     "updated_by": "irene"
   }
