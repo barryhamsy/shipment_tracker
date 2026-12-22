@@ -62323,6 +62323,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "56abb8935fa3fc6d4f5eab8d15fd569dd012da0c"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "f856898a8275d35d66f407b5f72d8d09b7d77fa7"
       }
     ],
     "chromascan": true,
