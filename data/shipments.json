@@ -61740,14 +61740,14 @@
     "customer_phone": "",
     "origin": "Miri",
     "destination": "Labuan",
-    "etd": "",
+    "etd": "2026-12-22",
     "eta": "",
-    "eta_customer": "",
+    "eta_customer": "2026-12-29",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Packing",
+    "delivery_status": "In Transit",
     "volume_liter": 838.4,
-    "remark": "",
+    "remark": "TD Cargo",
     "company": "ATDUNIA",
     "has_pod": false,
     "photos": [
@@ -61763,9 +61763,9 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-12-17 06:50:56",
-    "updated_at": "2026-12-18 06:55:30",
+    "updated_at": "2026-12-22 00:58:27",
     "created_by": "irene",
-    "updated_by": "carlos"
+    "updated_by": "irene"
   },
   {
     "id": 2997,
