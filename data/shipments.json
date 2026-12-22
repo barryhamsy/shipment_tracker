@@ -62489,14 +62489,14 @@
     "customer_phone": "",
     "origin": "Miri",
     "destination": "Labuan",
-    "etd": "",
+    "etd": "2026-12-22",
     "eta": "",
-    "eta_customer": "",
+    "eta_customer": "2026-12-29",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Packing",
+    "delivery_status": "In Transit",
     "volume_liter": 15.0,
-    "remark": "",
+    "remark": "Sealane",
     "company": "ATDUNIA",
     "has_pod": false,
     "photos": [
@@ -62512,9 +62512,9 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-12-21 05:20:42",
-    "updated_at": "2026-12-21 08:45:04",
+    "updated_at": "2026-12-22 01:04:13",
     "created_by": "irene",
-    "updated_by": "carlos"
+    "updated_by": "irene"
   },
   {
     "id": 3017,
