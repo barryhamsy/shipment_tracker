@@ -62818,6 +62818,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "e246d82a41ba3c10e0d336e0924af8d7fa858f32"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "5ac5d57e3d571c1aae9c4cd33638f52fe628e74a"
       }
     ],
     "chromascan": false,
