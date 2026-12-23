@@ -61024,7 +61024,7 @@
     "volume_liter": 760.0,
     "remark": "AT Dunia - Ujai",
     "company": "ATDUNIA",
-    "has_pod": false,
+    "has_pod": true,
     "photos": [],
     "chromascan": true,
     "tinting_pcs": 20,
