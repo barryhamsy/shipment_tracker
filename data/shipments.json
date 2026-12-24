@@ -62253,6 +62253,11 @@
         "slot": 3,
         "ext": "jpg",
         "sha": "f625cb31ce760857058ccf8d9a2e96176cdf3136"
+      },
+      {
+        "slot": 4,
+        "ext": "jpg",
+        "sha": "ed9050537fabf21638a4310a135693fbdee679a9"
       }
     ],
     "chromascan": false,
