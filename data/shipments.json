@@ -62713,6 +62713,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "81c055742247e47cc93bb8f57e01bac4787b8555"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "ed96102ef6f5c84c103050883e1551418b2ada76"
       }
     ],
     "chromascan": true,
