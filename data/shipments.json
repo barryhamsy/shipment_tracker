@@ -63292,7 +63292,13 @@
     "remark": "",
     "company": "ATDUNIA",
     "has_pod": false,
-    "photos": [],
+    "photos": [
+      {
+        "slot": 1,
+        "ext": "jpg",
+        "sha": "8a5429ace93183036410b7ac008c71cf8c444b7b"
+      }
+    ],
     "chromascan": true,
     "tinting_pcs": 19,
     "tinting_status": "Pending",
