@@ -63678,7 +63678,7 @@
     "eta_customer": "",
     "actual": "",
     "transporter": "AT DUNIA",
-    "delivery_status": "Pending",
+    "delivery_status": "Packing",
     "volume_liter": 1500.0,
     "remark": "",
     "company": "ATDUNIA",
@@ -63701,9 +63701,9 @@
     "tinting_started_at": "2026-12-29 08:30:02",
     "tinting_completed_at": "2026-12-29 08:30:09",
     "created_at": "2026-12-29 02:41:05",
-    "updated_at": "2026-12-29 02:41:05",
+    "updated_at": "2026-12-29 08:31:36",
     "created_by": "irene",
-    "updated_by": "irene"
+    "updated_by": "carlos"
   },
   {
     "id": 3047,
