@@ -63607,7 +63607,7 @@
     "customer_name": "OCEAN ELITE SUPPLIES",
     "customer_phone": "",
     "origin": "Miri",
-    "destination": "Vietnam",
+    "destination": "Self-Collection",
     "etd": "",
     "eta": "",
     "eta_customer": "",
@@ -63625,7 +63625,7 @@
     "tinting_started_at": null,
     "tinting_completed_at": null,
     "created_at": "2026-12-29 00:28:16",
-    "updated_at": "2026-12-29 00:28:16",
+    "updated_at": "2026-12-29 00:28:37",
     "created_by": "irene",
     "updated_by": "irene"
   }
