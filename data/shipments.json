@@ -63688,6 +63688,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "149defaeb298ee83423ec57755e147e0fd99d0de"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "c6074acb4956bed38351d7a16df5303eb044a5c4"
       }
     ],
     "chromascan": true,
