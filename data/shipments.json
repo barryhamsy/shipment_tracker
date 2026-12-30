@@ -63828,7 +63828,13 @@
     "remark": "",
     "company": "ATDUNIA",
     "has_pod": false,
-    "photos": [],
+    "photos": [
+      {
+        "slot": 1,
+        "ext": "jpg",
+        "sha": "70abd53c944a6a86a214c9370ed4ba3aa3621657"
+      }
+    ],
     "chromascan": true,
     "tinting_pcs": 32,
     "tinting_status": "Completed",
