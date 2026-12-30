@@ -63833,6 +63833,11 @@
         "slot": 1,
         "ext": "jpg",
         "sha": "70abd53c944a6a86a214c9370ed4ba3aa3621657"
+      },
+      {
+        "slot": 2,
+        "ext": "jpg",
+        "sha": "c6b1b46018278ef733e627886849b5f6c127eb20"
       }
     ],
     "chromascan": true,
