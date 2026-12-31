@@ -63042,7 +63042,7 @@
     "volume_liter": 2285.0,
     "remark": "",
     "company": "NEPTUNE",
-    "has_pod": true,
+    "has_pod": false,
     "photos": [
       {
         "slot": 1,
